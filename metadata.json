@@ -1,0 +1,5 @@
+{
+  "name": "ScholarRank AI - Academic Journal Partition Identifier",
+  "description": "An intelligent academic tool that automatically identifies journal tiers, JCR quartiles (Q1-Q4), and CAS partitions for academic journals and papers using real-time search grounding.",
+  "requestFramePermissions": []
+}
